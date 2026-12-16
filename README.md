@@ -71,3 +71,7 @@ Made with ❤️ by **NoName** ([`@N0NVW3`](https://github.com/N0NVW3))
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" />
+</div>
