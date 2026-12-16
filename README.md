@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=210&section=header&text=APK%20Extractor&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Smart%20APK%20%26%20XAPK%20Exporter%20for%20Android&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+<h1>📦 APK Extractor</h1>
+<p><b>Smart APK & XAPK Exporter for Android — No Root Required</b></p>
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/N0NVW3/APK-Extractor/releases/latest">
@@ -71,7 +71,3 @@ Made with ❤️ by **NoName** ([`@N0NVW3`](https://github.com/N0NVW3))
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" />
-</div>
